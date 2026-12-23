@@ -30,7 +30,7 @@ While it is on:
 
 - one more plug-in class is registered
 - the microphone's effect values in the registry, under `MMDevices\Audio\Capture`, are changed
-- the original values are saved under `HKLM\SOFTWARE\ArctMix\BeforeMic`
+- the original values are saved under `HKLM\SOFTWARE\ArctMixMic`
 
 Turning it off puts the microphone's values back as they were. **Remove plug-in** does the same.
 

@@ -31,7 +31,7 @@ A new version is checked against its SHA-256 checksum and takes the place of the
 The exe is not code-signed. The checksum guards against a damaged download, not against someone taking over the GitHub account.
 
 - **Turn it off:** switch off **Update automatically** in **Settings**. It is on by default.
-- **Go back:** turn that switch off, quit from the tray, delete the new `arctmix.exe` and rename `arctmix.old.exe` to `arctmix.exe`.
+- **Go back:** turn that switch off, and **Microphone EQ** too if the older version is from before 0.6.0, quit from the tray, delete the new `arctmix.exe` and rename `arctmix.old.exe` to `arctmix.exe`.
 - **Read-only folder:** the app cannot replace itself there, and **Settings** says so. Download the new version yourself, or move the app.
 - **By hand** (needed from versions before 0.5.0): quit from the tray, replace the exe and start it.
 
