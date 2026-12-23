@@ -1,26 +1,20 @@
-*From version 0.4.0.*
-
-Everything here works on the channel that is open on the Equalizer page, including the **Mic** tab of [[Microphone EQ|Microphone-EQ]], except the AutoEq curves and **Default tuning**. Smart volume is not part of a preset and stays as it is. Ctrl+Z takes a loaded EQ back.
+Everything here works on the channel that is open on the Equalizer page. Ctrl+Z takes a loaded EQ back. Smart volume is not part of a preset.
 
 ## Presets
 
 Press **Presets** on the Equalizer page.
 
-- **Save as…** stores the channel's EQ under a name.
-- Pick a name to load it. A tick marks the preset that matches the current EQ.
-- **Open presets folder** shows the files, to rename, delete or share them. They are plain text in `%APPDATA%\arctmix\presets`.
+- **Save as…** stores the EQ under a name.
+- Pick a name to load it. A tick marks the one in use.
+- **Open presets folder** shows the files, to rename, delete or share them.
 
-## AutoEq curves
-
-The menu includes the four curves that [AutoEq](https://github.com/jaakkopasanen/AutoEq) made for this headset, named by who measured it and how. They are for headphones, so the **Mic** tab does not offer them. None is labelled as measured over the 2.4 GHz link.
-
-They play quieter, because each comes with a **Preamp** of about −5 dB that makes room for its boosts. **Flat** and **Default tuning** set a negative preamp back to 0.
+The menu also has four [AutoEq](https://github.com/jaakkopasanen/AutoEq) curves for this headset, but not on the **Mic** tab. They play quieter, because their negative **Preamp** makes room for the boosts.
 
 ## Copy and paste
 
-Press **Ctrl+C** on the Equalizer page to copy the channel's EQ as text, and **Ctrl+V** to paste one: on another channel, from a friend, or from AutoEq's `ParametricEQ.txt` files.
+**Ctrl+C** on the Equalizer page copies the EQ as text. **Ctrl+V** pastes one from another channel, a friend, or an AutoEq `ParametricEQ.txt` file.
 
-The text is in the format of Equalizer APO:
+The text uses the Equalizer APO format:
 
 ```
 Preamp: -5.8 dB
@@ -28,9 +22,11 @@ Filter 1: ON LSC Fc 105 Hz Gain 0.2 dB Q 0.70
 Filter 2: ON PK Fc 4875 Hz Gain 6.6 dB Q 1.76
 ```
 
-An EQ is loaded completely or not at all. It can have:
+| Allowed | |
+|---|---|
+| Filters | Up to 10: `PK`, `LSC`, `HSC`, `LPQ`, `HPQ` or `NO` |
+| Gain and preamp | −12 to +12 dB |
+| Q | 0.1 to 10 |
+| Frequency | 20 Hz to 20 kHz |
 
-- up to 10 filters: `PK`, `LSC`, `HSC`, `LPQ`, `HPQ` or `NO`
-- gain and preamp from −12 to +12 dB, Q from 0.1 to 10, and 20 Hz to 20 kHz
-
-Graphic EQs, filters with a bandwidth instead of a Q, and separate left and right channels are refused.
+Anything else is refused as a whole, such as graphic EQs, filters with a bandwidth instead of a Q, or separate left and right channels.
