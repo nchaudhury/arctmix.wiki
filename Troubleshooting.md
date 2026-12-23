@@ -1,0 +1,14 @@
+| Problem | Try this |
+|---|---|
+| The mixer and EQ do nothing | Look at **Audio plug-in** in **Settings**. It says what is wrong, and its button installs, updates or turns on the plug-in |
+| "Another headset program is running" | Press **Close it**. This ends SteelSeries GG at once |
+| "Waiting for the headset's base station" | Check the USB cable, and that the headset's output is enabled in Windows' sound settings |
+| One program ignores its channel | Set that program's own output to **Default**, and turn off exclusive mode if it has one |
+| One program is silent | Look for a muted channel, a fader at 0, or ChatMix at one end |
+| Volume keys do nothing | Turn off **Lock volume at 100%** |
+| "Blocked by Windows" under Mic | Let desktop apps use the microphone in Windows' privacy settings |
+| Strong boosts sound harsh | Lower **Volume boost** or the gains |
+
+**Start fresh:** quit the app and delete `%APPDATA%\arctmix\config.txt`.
+
+**Still stuck?** [Report it](https://github.com/nchaudhury/arctmix/issues/new/choose) with your Windows version and the app version from the bottom of **Settings**.
