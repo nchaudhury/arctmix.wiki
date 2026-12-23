@@ -15,13 +15,15 @@ flowchart LR
   M --> H[Headset]
 ```
 
+If you turn on [[Microphone EQ|Microphone-EQ]], ArctMix also puts the plug-in on the headset's microphone.
+
 The app only sends settings to the plug-in. When the app is closed, sound passes through unchanged. After a crash that takes up to five seconds.
 
 The plug-in runs in Windows' audio engine and puts nothing into your games. It has not been tested with anti-cheat software.
 
 ## Why it needs admin rights
 
-The app itself runs without them. Only **Install**, **Update** and **Remove plug-in** ask, because they do things Windows keeps for administrators:
+The app itself runs without them. Only **Install**, **Update**, **Remove plug-in** and turning **Microphone EQ** on or off ask, because they do things Windows keeps for administrators:
 
 | What it does | Why |
 |---|---|
@@ -32,11 +34,13 @@ The app itself runs without them. Only **Install**, **Update** and **Remove plug
 
 The headset's old values are saved first, and **Remove plug-in** puts them back and deletes the rest. If an install fails, the app undoes it.
 
+The table is about the headset's output. [[What Microphone EQ changes|Microphone-EQ]] is listed on its own page.
+
 It is not a kernel driver, and Secure Boot, memory integrity and Windows' other protection settings stay as they are. The plug-in is not code-signed; the code is in [`apo/`](https://github.com/nchaudhury/arctmix/tree/main/apo) and the installer in [`src/setup.rs`](https://github.com/nchaudhury/arctmix/blob/main/src/setup.rs).
 
 ## What it costs in latency
 
-Nothing that could be measured. This is the median time from a program handing over sound until it is in Windows' mix, with 20 streams per row, on one PC:
+For the sound you hear, nothing that could be measured. These figures do not cover the microphone. This is the median time from a program handing over sound until it is in Windows' mix, with 20 streams per row, on one PC:
 
 | | Delay |
 |---|---|
@@ -52,4 +56,4 @@ The real cost is a little processor time for each program that plays.
 
 ## What skips the plug-in
 
-Programs that use the headset exclusively, or ask Windows for unprocessed sound, play without the mixer and EQ.
+Programs that use the headset exclusively, or ask Windows for unprocessed sound, play without the mixer and EQ. Programs that ask for unprocessed microphone sound skip [[Microphone EQ|Microphone-EQ]].

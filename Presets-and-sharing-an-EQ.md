@@ -1,6 +1,6 @@
 *From version 0.4.0.*
 
-Everything here works on the channel that is open on the Equalizer page. Smart volume is not part of a preset and stays as it is. Ctrl+Z takes a loaded EQ back.
+Everything here works on the channel that is open on the Equalizer page, including the **Mic** tab of [[Microphone EQ|Microphone-EQ]], except the AutoEq curves and **Default tuning**. Smart volume is not part of a preset and stays as it is. Ctrl+Z takes a loaded EQ back.
 
 ## Presets
 
@@ -12,7 +12,7 @@ Press **Presets** on the Equalizer page.
 
 ## AutoEq curves
 
-The menu includes the four curves that [AutoEq](https://github.com/jaakkopasanen/AutoEq) made for this headset, named by who measured it and how. None is labelled as measured over the 2.4 GHz link.
+The menu includes the four curves that [AutoEq](https://github.com/jaakkopasanen/AutoEq) made for this headset, named by who measured it and how. They are for headphones, so the **Mic** tab does not offer them. None is labelled as measured over the 2.4 GHz link.
 
 They play quieter, because each comes with a **Preamp** of about −5 dB that makes room for its boosts. **Flat** and **Default tuning** set a negative preamp back to 0.
 
