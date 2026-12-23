@@ -7,7 +7,9 @@
 | One program is silent | Look for a muted channel, a fader at 0, or ChatMix at one end |
 | Volume keys do nothing | Turn off **Lock volume at 100%** |
 | "Blocked by Windows" under Mic | Let desktop apps use the microphone in Windows' privacy settings |
-| Strong boosts sound harsh | Lower **Volume boost** or the gains |
+| Loud songs crackle, or strong boosts sound harsh | Lower **Preamp** or the gains. Boosts can push loud music past full scale |
+| An AutoEq curve sounds quiet | Its negative **Preamp** makes room for its boosts. Turn the headset up |
+| "Nothing changed: that EQ…" | The text has something the app cannot reproduce. See [what it reads](Presets-and-sharing-an-EQ#copy-and-paste) |
 
 **Start fresh:** quit the app and delete `%APPDATA%\arctmix\config.txt`.
 
