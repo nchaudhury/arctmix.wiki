@@ -10,6 +10,14 @@ Press **Presets** on the Equalizer page.
 
 The menu also has four [AutoEq](https://github.com/jaakkopasanen/AutoEq) curves for this headset, but not on the **Mic** tab. They play quieter, because their negative **Preamp** makes room for the boosts.
 
+## Your own default
+
+*From version 0.7.0.*
+
+Hold **Default tuning** until the button is full. The channel's EQ is now its default, and a click on the button loads it. Each channel has its own, except the microphone.
+
+**Presets** > **Reset default tuning** brings the app's own tuning back.
+
 ## Copy and paste
 
 **Ctrl+C** on the Equalizer page copies the EQ as text. **Ctrl+V** pastes one from another channel, a friend, or an AutoEq `ParametricEQ.txt` file.

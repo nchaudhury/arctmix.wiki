@@ -14,7 +14,7 @@ Drag a program to another channel and the app remembers. ChatMix balances Game a
 
 ## Equalizer
 
-Drag a point to change frequency and gain. Turn the mouse wheel over it to change its width. Ctrl+Z undoes.
+Drag a point to change frequency and gain. Turn the mouse wheel over it to change its width. Click a point to see its settings, and an empty spot to hide them. Ctrl+Z undoes.
 
 ![Equalizer page](images/equalizer.png)
 
